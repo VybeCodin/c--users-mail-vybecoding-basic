@@ -1,19 +1,19 @@
 export default function Home() {
   return (
     <>
-      <nav className="container nav">
-        <div className="logo">
-          <span className="logo-dot" />
-          basic
-        </div>
-        <div className="nav-links">
-          <a href="#features">Features</a>
-          <a href="#docs">Docs</a>
-          <a href="#about">About</a>
-        </div>
-      </nav>
+      <header className="site-header">
+        <nav className="container nav">
+          <div className="logo">
+            <span className="logo-dot" />
+            basic
+          </div>
+          <div className="nav-links">
+            <a href="#features">Features</a>
+            <a href="#docs">Docs</a>
+            <a href="#about">About</a>
+          </div>
+        </nav>
 
-      <main>
         <section className="container hero">
           <span className="eyebrow">
             <span className="eyebrow-dot" />
@@ -36,7 +36,9 @@ export default function Home() {
             </a>
           </div>
         </section>
+      </header>
 
+      <main>
         <section id="features" className="container features">
           <div className="card">
             <div className="card-icon">⚡</div>

@@ -46,6 +46,30 @@ a {
   padding: 0 1.5rem;
 }
 
+/* Header */
+.site-header {
+  position: relative;
+  min-height: 680px;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(10, 10, 15, 0.54), rgba(10, 10, 15, 0.28) 45%, rgba(10, 10, 15, 0.82)),
+    linear-gradient(180deg, rgba(10, 10, 15, 0.22), rgba(10, 10, 15, 0.9)),
+    url("/images/header-bg.jpeg") center / cover no-repeat;
+}
+
+.site-header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 68%, var(--bg) 100%);
+}
+
+.site-header > * {
+  position: relative;
+  z-index: 1;
+}
+
 /* Nav */
 .nav {
   display: flex;
@@ -84,7 +108,7 @@ a {
 
 /* Hero */
 .hero {
-  padding: 6rem 0 5rem;
+  padding: 8rem 0 7rem;
   text-align: center;
 }
 
